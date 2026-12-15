@@ -28,7 +28,7 @@ Las ventas se guardan en `ventas.json` en la misma carpeta. Ese archivo es local
 - `main.py` muestra el menú y recibe las opciones.
 - `modelos.py` contiene las clases `Tenis` y `Venta`, y las validaciones de datos.
 - `tienda.py` contiene la clase `Tienda`, que registra, guarda y recupera ventas.
-- `test_drop_kicks.py` contiene las pruebas del programa.
+- `pruebas_drop_kicks.py` contiene las pruebas del programa.
 
 ## Seguridad y errores
 
@@ -36,7 +36,7 @@ El programa comprueba que las opciones, los tamaños y las cantidades sean váli
 
 ## Pruebas
 
-Desde la misma carpeta, ejecuta `python -m unittest -v`.
+Desde la misma carpeta, ejecuta `python -m unittest -v pruebas_drop_kicks`.
 
 ## Versión final
 
